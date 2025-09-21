@@ -1,0 +1,23 @@
+{
+  "name": "local-skill-sharing",
+  "version": "1.0.0",
+  "description": "Platform connecting local experts with those in need of services",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js"
+  },
+  "dependencies": {
+    "body-parser": "^1.20.3",
+    "express": "^4.21.2",
+    "sqlite3": "^5.1.7"
+  },
+  "keywords": [
+    "local",
+    "skills",
+    "sharing",
+    "community"
+  ],
+  "author": "Your Name",
+  "license": "MIT"
+}
